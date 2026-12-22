@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6f1">
+  <title>Food Menu — Saffron & Stone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Saffron and Stone home"><span class="brand-mark" aria-hidden="true">S<span>&</span>S</span><span class="brand-name">SAFFRON <span>&</span> STONE<small>GOOD FOOD. GOOD COMPANY.</small></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a href="/">Home</a><a href="/food.html" aria-current="page">Menu</a><a href="/grievance.html">Grievance</a><a class="order-nav-cta" href="/order.html">Order now <span data-order-count>0</span></a><a class="nav-cta" href="/booking.html">Book a table <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main class="category-page section-wrap">
+    <p class="eyebrow"><span></span> FROM OUR KITCHEN</p>
+    <div class="page-heading-row"><h1>Food, made<br><em>to be shared.</em></h1><p>Punjabi favorites and seasonal plates, prepared fresh and served with care.</p></div>
+    <nav class="category-tabs" aria-label="Menu categories">
+      <a class="is-current" href="/food.html" aria-current="page">Food</a>
+      <a href="/desserts.html">Desserts</a>
+      <a href="/drinks.html">Drinks</a>
+    </nav>
+    <div class="menu-selection"><h2 id="menu-selection-title">Food menu</h2><span id="menu-selection-count">Loading menu...</span></div>
+    <div class="menu-grid" id="menu-grid" data-category="food" aria-live="polite"><p class="menu-status">A moment while we set the table...</p></div>
+    <p id="cart-feedback" class="cart-feedback" role="status" aria-live="polite"></p>
+    <p class="menu-footnote">All prices are in INR. Please let us know about any dietary requirements when you book.</p>
+    <a class="button button-dark page-booking-link" href="/booking.html">Book a table <span aria-hidden="true">↗</span></a>
+  </main>
+  <footer class="site-footer">
+    <a class="footer-brand" href="/">SAFFRON <span>&</span> STONE</a><span>MADE WITH CARE IN PUNJAB · © <span data-year></span></span><a href="/grievance.html">FEEDBACK & GRIEVANCE</a>
+  </footer>
+</body>
+</html>

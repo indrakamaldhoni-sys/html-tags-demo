@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6f1">
+  <title>Order Online — Saffron & Stone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Saffron and Stone home"><span class="brand-mark" aria-hidden="true">S<span>&</span>S</span><span class="brand-name">SAFFRON <span>&</span> STONE<small>GOOD FOOD. GOOD COMPANY.</small></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a href="/">Home</a><a href="/food.html">Menu</a><a href="/grievance.html">Grievance</a><a class="order-nav-cta" href="/order.html" aria-current="page">Order now <span data-order-count>0</span></a><a class="nav-cta" href="/booking.html">Book a table <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main class="order-page section-wrap">
+    <div class="page-intro order-page-intro">
+      <p class="eyebrow"><span></span> GOOD FOOD, ON ITS WAY</p>
+      <h1>Order for<br><em>delivery.</em></h1>
+      <p>Add your favorites, share your delivery details, and send your order to our team.</p>
+    </div>
+    <div class="order-layout">
+      <section class="order-cart-panel" aria-labelledby="order-cart-heading">
+        <div class="order-panel-heading"><h2 id="order-cart-heading">Your order</h2><a href="/food.html">Add more items <span aria-hidden="true">↗</span></a></div>
+        <p id="cart-feedback" class="cart-feedback" role="status" aria-live="polite"></p>
+        <div id="order-items" class="order-items"><p class="menu-status">Loading your order...</p></div>
+        <div id="order-empty" class="order-empty" hidden>
+          <p>Your cart is empty.</p>
+          <a class="button button-dark" href="/food.html">Browse the menu <span aria-hidden="true">↗</span></a>
+        </div>
+        <div id="order-summary" class="order-summary" hidden>
+          <div><span>Food subtotal</span><strong id="order-subtotal">₹0</strong></div>
+          <p>Delivery availability, fee, and final total will be confirmed by our team before preparing your order.</p>
+        </div>
+      </section>
+      <section class="checkout-panel" aria-labelledby="checkout-heading">
+        <h2 id="checkout-heading">Delivery details</h2>
+        <form class="reservation-form" id="order-form" hidden>
+          <label><span>Your name</span><input name="name" type="text" autocomplete="name" minlength="2" maxlength="80" placeholder="Name for the order" required></label>
+          <label><span>Mobile number</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" minlength="10" maxlength="14" placeholder="10-digit mobile number" required></label>
+          <label><span>Email address <span class="optional">(optional)</span></span><input name="email" type="email" autocomplete="email" maxlength="254" placeholder="you@example.com"></label>
+          <label><span>Delivery address</span><textarea name="address" autocomplete="street-address" rows="3" minlength="8" maxlength="200" placeholder="House / flat, street, area" required></textarea></label>
+          <label><span>Landmark <span class="optional">(optional)</span></span><input name="landmark" type="text" maxlength="100" placeholder="Nearby landmark"></label>
+          <div class="form-row">
+            <label><span>City / town</span><input name="city" type="text" autocomplete="address-level2" minlength="2" maxlength="80" value="Fatehgarh Sahib" required></label>
+            <label><span>PIN code</span><input name="postal_code" type="text" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{6}" maxlength="6" value="147306" required></label>
+          </div>
+          <label><span>Payment</span><select name="payment_method" required><option value="cod">Cash on delivery</option></select></label>
+          <button class="button button-dark submit-button" type="submit">Place order <span aria-hidden="true">↗</span></button>
+          <p class="order-payment-note">No online payment is collected. Pay in cash on delivery. Our team will call to confirm your order and delivery details.</p>
+        </form>
+        <p class="form-message" id="order-message" role="status" aria-live="polite"></p>
+        <div class="checkout-empty-note" id="checkout-empty-note">Add dishes to your cart to continue to checkout.</div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <a class="footer-brand" href="/">SAFFRON <span>&</span> STONE</a><span>MADE WITH CARE IN PUNJAB · © <span data-year></span></span><a href="/grievance.html">FEEDBACK & GRIEVANCE</a>
+  </footer>
+</body>
+</html>

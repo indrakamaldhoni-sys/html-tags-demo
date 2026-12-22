@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6f1">
+  <title>Book a Table — Saffron & Stone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Saffron and Stone home"><span class="brand-mark" aria-hidden="true">S<span>&</span>S</span><span class="brand-name">SAFFRON <span>&</span> STONE<small>GOOD FOOD. GOOD COMPANY.</small></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a href="/">Home</a><a href="/food.html">Menu</a><a href="/grievance.html">Grievance</a><a class="order-nav-cta" href="/order.html">Order now <span data-order-count>0</span></a><a class="nav-cta" href="/booking.html" aria-current="page">Book a table <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main>
+    <div class="page-intro section-wrap">
+      <p class="eyebrow"><span></span> SAVE YOURSELF A SEAT</p>
+      <h1>There's a place<br><em>for you here.</em></h1>
+      <p>Choose your date and time. We'll be in touch to confirm your reservation.</p>
+    </div>
+    <section class="reservation-section standalone-form-section">
+      <div class="reservation-image" role="img" aria-label="A table ready for dinner"></div>
+      <div class="reservation-panel">
+        <form class="reservation-form" id="reservation-form">
+          <label><span>Your name</span><input name="name" type="text" autocomplete="name" placeholder="How should we know you?" minlength="2" maxlength="80" required></label>
+          <label><span>Email address</span><input name="email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="254" required></label>
+          <div class="form-row">
+            <label><span>Date</span><input name="date" type="date" required></label>
+            <label><span>Time</span><select name="time" required><option value="">Choose a time</option><option>5:00 PM</option><option>5:30 PM</option><option>6:00 PM</option><option>6:30 PM</option><option>7:00 PM</option><option>7:30 PM</option><option>8:00 PM</option><option>8:30 PM</option><option>9:00 PM</option></select></label>
+          </div>
+          <div class="form-row">
+            <label><span>How many?</span><select name="guests" required><option value="">Guests</option><option value="1">Just me</option><option value="2">2 people</option><option value="3">3 people</option><option value="4">4 people</option><option value="5">5 people</option><option value="6">6 people</option><option value="7">7 people</option><option value="8">8 people</option></select></label>
+            <label><span>Anything to celebrate?</span><select name="occasion"><option value="">Just a lovely meal</option><option>Birthday</option><option>Anniversary</option><option>Just because</option></select></label>
+          </div>
+          <label><span>A note for us <span class="optional">(optional)</span></span><textarea name="notes" rows="3" maxlength="500" placeholder="Dietary needs, a special request..."></textarea></label>
+          <button class="button button-dark submit-button" type="submit">Request a reservation <span aria-hidden="true">↗</span></button>
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+          <p class="form-fineprint">Your request is saved for the restaurant team to review. We'll contact you to confirm.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <a class="footer-brand" href="/">SAFFRON <span>&</span> STONE</a><span>MADE WITH CARE IN PUNJAB · © <span data-year></span></span><a href="/grievance.html">FEEDBACK & GRIEVANCE</a>
+  </footer>
+</body>
+</html>
