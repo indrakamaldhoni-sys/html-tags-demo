@@ -1,74 +1,128 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en-IN">
 <head>
-    <title>HTML Tags Demo</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6f1">
+  <meta name="description" content="Seasonal Punjabi cooking, generous pours, and good company at Saffron & Stone in Fatehgarh Sahib.">
+  <title>Saffron & Stone — A neighborhood table</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/script.js" defer></script>
 </head>
 <body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Saffron and Stone home">
+      <span class="brand-mark" aria-hidden="true">S<span>&</span>S</span>
+      <span class="brand-name">SAFFRON <span>&</span> STONE<small>GOOD FOOD. GOOD COMPANY.</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+      <span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/food.html">Menu</a>
+      <a href="/grievance.html">Grievance</a>
+      <a class="order-nav-cta" href="/order.html">Order now <span data-order-count>0</span></a>
+      <a class="nav-cta" href="/booking.html">Book a table <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
 
-    <!-- 10 Semantic Tags -->
-    <header>Header</header>
-    <nav>Navigation Menu</nav>
-    <main>Main Content</main>
-    <section>Section</section>
-    <article>Article</article>
-    <aside>Sidebar</aside>
-    <figure>
-        <img src="image.jpg" alt="Sample">
-        <figcaption>Image Caption</figcaption>
-    </figure>
-    <footer>Footer</footer>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-photo" role="img" aria-label="A warmly lit table set for dinner"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> SECTOR - 18 · FATEHGARH SAHIB</p>
+        <h1>A little more<br>room at <em>our</em> table.</h1>
+        <p class="hero-copy">Punjabi favorites, fresh seasonal plates, and a warm welcome. Come hungry, leave happy.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="/order.html">Order online <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="/food.html">Explore the menu <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-note"><span class="note-stars" aria-label="five stars">★★★★★</span><span>GOOD FOOD, GOOD COMPANY</span></div>
+      </div>
+      <div class="hero-caption"><span>FATEHGARH SAHIB</span><span>MADE SLOWLY, SHARED GENEROUSLY</span></div>
+    </section>
 
-    <hr>
+    <section class="intro section-wrap">
+      <div class="intro-kicker"><span class="eyebrow">A PLACE TO PAUSE</span><span class="kicker-line"></span></div>
+      <div class="intro-copy">
+        <h2>Come as you are.<br><em>Stay for one more.</em></h2>
+        <div>
+          <p>From comfort-filled Punjabi classics to something sweet after dinner, there is always room for one more at our table.</p>
+          <a class="text-link dark-link" href="/booking.html">Save yourself a seat <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
 
-    <!-- 10 Non-Semantic Tags -->
-    <div>Division Container</div>
-    <span>Inline Container</span>
-    <b>Bold Text</b>
-    <i>Italic Text</i>
-    <u>Underlined Text</u>
-    <font>Font Tag</font>
-    <center>Centered Text</center>
-    <big>Big Text</big>
-    <small>Small Text</small>
-    <tt>Teletype Text</tt>
+    <section class="category-section">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span></span> TAKE YOUR PICK</p>
+            <h2>What sounds<br><em>good today?</em></h2>
+          </div>
+          <p class="heading-aside">Choose a menu to see its dishes<br>and prices on a dedicated page.</p>
+        </div>
+        <div class="category-cards">
+          <a class="category-card" href="/food.html">
+            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="A freshly prepared Punjabi meal" loading="lazy">
+            <span class="category-card-copy"><span>01 / THE KITCHEN</span><strong>Food</strong><span>Explore the food menu ↗</span></span>
+          </a>
+          <a class="category-card" href="/desserts.html">
+            <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="A selection of traditional Indian desserts" loading="lazy">
+            <span class="category-card-copy"><span>02 / A SWEET FINISH</span><strong>Desserts</strong><span>See all desserts ↗</span></span>
+          </a>
+          <a class="category-card" href="/drinks.html">
+            <img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="A freshly brewed cup of chai" loading="lazy">
+            <span class="category-card-copy"><span>03 / SOMETHING TO SIP</span><strong>Drinks</strong><span>Browse drinks ↗</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
 
-    <hr>
+    <section class="reviews-section section-wrap">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span></span> SAMPLE GUEST REVIEWS</p>
+          <h2>A few kind words<br><em>about the table.</em></h2>
+        </div>
+        <p class="heading-aside">Example reviews for preview.<br>Replace with verified guest feedback.</p>
+      </div>
+      <div class="review-cards">
+        <article class="review-card">
+          <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>“The food was fresh, full of flavor, and the staff made us feel right at home.”</blockquote>
+          <p>Arnav Kumar <span>· Sample review</span></p>
+        </article>
+        <article class="review-card">
+          <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>“A lovely place for dinner. The paneer tikka and warm service were a highlight.”</blockquote>
+          <p>Prashant Kumar <span>· Sample review</span></p>
+        </article>
+      </div>
+    </section>
 
-    <!-- 10 Block-Level Tags -->
-    <div>Div</div>
-    <p>Paragraph</p>
-    <h1>Heading 1</h1>
-    <h2>Heading 2</h2>
-    <ul>
-        <li>List Item</li>
-    </ul>
-    <ol>
-        <li>Ordered Item</li>
-    </ol>
-    <section>Section</section>
-    <article>Article</article>
-    <form>
-        <input type="text">
-    </form>
-    <table border="1">
-        <tr>
-            <td>Table Data</td>
-        </tr>
-    </table>
+    <section class="visit-section section-wrap" id="visit">
+      <div>
+        <p class="eyebrow"><span></span> COME ON IN</p>
+        <h2>We'll leave<br><em>the light on.</em></h2>
+      </div>
+      <div class="visit-details">
+        <div><span class="detail-label">FIND THE DOOR</span><p>SECTOR - 18 Shamsher Nagar<br>Fatehgarh Sahib, Punjab 147306</p></div>
+        <div><span class="detail-label">WHEN WE'RE HERE</span><p>Tuesday – Sunday<br>5:00 pm – 10:00 pm</p></div>
+        <div><span class="detail-label">SAY HELLO</span><p><a href="tel:+919508589211">9508589211</a><br><a href="mailto:indrakamaldhoni@gmail.com">indrakamaldhoni@gmail.com</a></p></div>
+      </div>
+      <a class="map-link" href="https://maps.google.com/?q=SECTOR%20-%2018%20Shamsher%20Nagar%2C%20Fatehgarh%20Sahib%2C%20Punjab%20147306" target="_blank" rel="noreferrer">GET DIRECTIONS <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
 
-    <hr>
-
-    <!-- 10 Inline Tags -->
-    <a href="#">Link</a>
-    <span>Span</span>
-    <b>Bold</b>
-    <i>Italic</i>
-    <u>Underline</u>
-    <strong>Strong</strong>
-    <em>Emphasis</em>
-    <mark>Marked</mark>
-    <small>Small</small>
-    <code>Code</code>
-
+  <footer class="site-footer">
+    <a class="footer-brand" href="/">SAFFRON <span>&</span> STONE</a>
+    <span>MADE WITH CARE IN PUNJAB · © <span data-year></span></span>
+    <a href="/grievance.html">FEEDBACK & GRIEVANCE</a>
+  </footer>
 </body>
 </html>
